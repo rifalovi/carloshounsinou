@@ -5,6 +5,7 @@ const LOCALES = ["fr", "en"];
 const SLUGS = [
   "institutional-pilot",
   "incubation-platform",
+  "fiches-pays",
   "tbs-pdc",
   "eu-platforms",
   "indicators-platform",

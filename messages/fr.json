@@ -66,7 +66,7 @@
         "period": "2024 à aujourd'hui",
         "title": "Ingénierie de projets internationaux · Expert suivi-évaluation",
         "org": "Organisation Internationale de la Francophonie · Paris",
-        "description": "Chargé d'ingénierie de projets internationaux au Service Conception et Suivi de Projet, avec un rôle clé dans la mise en œuvre de stratégies de développement axées sur les résultats : conception, suivi et analyse des projets, structuration des cadres logiques et des chaînes de résultats, coordination multi-bailleurs et reporting institutionnel alignés sur les standards OCDE-CAD, encadrement méthodologique des équipes sur les standards de redevabilité. En parallèle, pilotage de la modernisation des dispositifs de suivi-évaluation : architecture d'une plateforme institutionnelle de pilotage d'un portefeuille de programmes multilatéraux, et pilotage de bout en bout d'une plateforme de cartographie des projets intégrant une extraction de données par intelligence artificielle encadrée (RAG documentaire, garde-fous éthiques, anti-hallucination), en supervision technique d'un prestataire externe et en coordination de la conformité institutionnelle. Approche : stratégie et exécution alignées sur la GAR, indépendance vis-à-vis des prestataires, transmissibilité institutionnelle, supervision et formation des équipes référentes sur plusieurs pays.",
+        "description": "Chargé d'ingénierie de projets internationaux au Service Conception et Suivi de Projet, avec un rôle clé dans la mise en œuvre de stratégies de développement axées sur les résultats : conception, suivi et analyse des projets, structuration des cadres logiques et des chaînes de résultats, coordination multi-bailleurs et reporting institutionnel alignés sur les standards OCDE-CAD, encadrement méthodologique des équipes sur les standards de redevabilité. En parallèle, pilotage de la modernisation des dispositifs de suivi-évaluation : architecture d'une plateforme institutionnelle de pilotage d'un portefeuille de programmes multilatéraux, et pilotage de bout en bout d'une plateforme de cartographie des projets intégrant une extraction de données par intelligence artificielle encadrée (RAG documentaire, garde-fous éthiques, anti-hallucination), en supervision technique d'un prestataire externe et en coordination de la conformité institutionnelle. Livrables concrets : une plateforme d'incubation et de pilotage de projets (formation GAR et S&E, incubation guidée en six étapes, indicateurs SMART, analyse de l'enquête annuelle, assistant conversationnel adossé au référentiel S&E), une plateforme de production des fiches pays des États membres à partir d'une source unique, et la cartographie des projets multilatéraux avec extraction documentaire par IA. Approche: stratégie et exécution alignées sur la GAR, indépendance vis-à-vis des prestataires, transmissibilité institutionnelle, supervision et formation des équipes référentes sur plusieurs pays.",
         "tags": [
           "Multilatéral",
           "S&E · GAR",
@@ -162,10 +162,10 @@
   },
   "flagship": {
     "eyebrow": "Réalisations phares",
-    "h2Part1": "Onze architectures, onze",
+    "h2Part1": "Douze architectures, douze",
     "h2Emphasis": "échelles",
     "h2End": " de transformation.",
-    "intro": "Une sélection de onze architectures phares, du pilotage institutionnel multilatéral au produit SaaS en propre, en passant par les bailleurs européens, la gouvernance territoriale, les opérations privées, la vie communautaire et culturelle, et l'analyse de données hors ligne. Chacune témoigne d'une combinaison rare : conception stratégique, pilotage opérationnel, livraison technique.",
+    "intro": "Une sélection de douze architectures phares, du pilotage institutionnel multilatéral au produit SaaS en propre, en passant par les bailleurs européens, la gouvernance territoriale, les opérations privées, la vie communautaire et culturelle, et l'analyse de données hors ligne. Chacune témoigne d'une combinaison rare : conception stratégique, pilotage opérationnel, livraison technique.",
     "cards": [
       {
         "id": "institutional-pilot",
@@ -251,6 +251,51 @@
             "label": "En savoir plus →",
             "type": "detail",
             "href": "/realisations/incubation-platform"
+          }
+        ]
+      },
+      {
+        "id": "fiches-pays",
+        "visual": "fiches",
+        "category": "Plateforme éditoriale institutionnelle",
+        "role": "Concepteur · Architecte fonctionnel · Porteur",
+        "title": "Plateforme de production des fiches pays",
+        "subtitle": "Organisation internationale · Paris",
+        "status": "MVP livré · Mise en service interne",
+        "statusType": "dev",
+        "description": "Plateforme qui fait de la fiche pays longue la source de vérité unique et en dérive automatiquement la fiche synthétique et la fiche de communication, pour les quelque 90 États et gouvernements membres d'une organisation internationale. Indicateurs chiffrés sourcés et datés depuis des données publiques, contributions en mode suggestion tracée, linter rédactionnel, IA qui propose au point d'usage sans jamais écrire à la place de l'humain, exports Word conformes.",
+        "specs": [
+          {
+            "label": "Source unique",
+            "value": "1 saisie · 3 formats générés"
+          },
+          {
+            "label": "Référentiel",
+            "value": "90 pays · 3 programmes · 20 projets"
+          },
+          {
+            "label": "IA encadrée",
+            "value": "Propose et pointe, n'écrit jamais"
+          },
+          {
+            "label": "Qualité",
+            "value": "800 tests · 48 migrations · RLS + audit"
+          }
+        ],
+        "hasAI": true,
+        "stack": [
+          "Next.js",
+          "TypeScript",
+          "PostgreSQL · Supabase",
+          "RLS · Zod",
+          "Export Word",
+          "IA encadrée"
+        ],
+        "actions": [
+          {
+            "label": "En savoir plus →",
+            "type": "detail",
+            "href": "/realisations/fiches-pays"
           }
         ]
       },
@@ -1011,6 +1056,28 @@
         ],
         "results": "Plateforme livrée et déployée en production. Adoptée par l'institution pour l'accompagnement de son prochain cycle de projets. Les modules d'analyse et de reporting ont permis de réduire significativement le temps de préparation des rapports d'avancement.",
         "stackDetail": "Architecture full-stack · Base vectorielle · IA générative encadrée (RAG + Vision) · Workflow multi-rôles · RLS · Cron alertes · Reporting automatisé"
+      },
+      {
+        "id": "fiches-pays",
+        "metaTitle": "Plateforme de production des fiches pays · Carlos Hounsinou",
+        "metaDescription": "Plateforme institutionnelle qui produit trois formats de fiche pays depuis une source unique : indicateurs sourcés, suggestions tracées, linter rédactionnel, IA encadrée, exports Word.",
+        "title": "Plateforme de production des fiches pays",
+        "subtitle": "Organisation internationale · Paris",
+        "category": "Plateforme éditoriale institutionnelle",
+        "status": "MVP livré · Mise en service interne",
+        "context": "Une organisation internationale produit une fiche par État ou gouvernement membre, en trois formats : fiche longue de référence, fiche synthétique infographique et fiche de communication. La production était manuelle : Word en mode révision, circuit d'e-mails, vérifications croisées à la main, mises en page refaites dans d'autres outils. Résultat : délais longs, données périmées, incohérences entre formats et non-conformité typographique fréquente.",
+        "challenge": "Faire de la fiche longue la source de vérité unique, sans double saisie, pour un document à diffusion restreinte : hébergement et contrôle d'accès stricts, dix rôles aux permissions distinctes, aucun chiffre sans source ni millésime, aucune donnée inventée, et une IA qui assiste sans jamais engager l'organisation sur un fait non vérifié.",
+        "approach": [
+          "Modèle de données structuré par sections, versions et activités de coopération, avec référentiel des 90 pays, des 3 programmes stratégiques et des 20 projets de la programmation en cours.",
+          "Contributions en mode suggestion tracée : chaque proposition transporte une intention typée, arbitrée par un coordinateur puis par l'administrateur ; rien ne se supprime, chaque version est conservée.",
+          "Sourcing des indicateurs chiffrés auprès de connecteurs publics (Banque mondiale, PNUD, FMI, classements internationaux) avec source, date et fraîcheur affichées au point d'usage.",
+          "Système de veille à trois niveaux de confiance (certain, probable, à vérifier) : l'agent alerte et pointe la rubrique concernée, l'humain reste la source de vérité de ce qui entre dans la fiche.",
+          "Linter rédactionnel appliquant les règles du guide de production (style télégraphique, chronologie, typographie) et exports Word des trois formats depuis la source unique.",
+          "Sécurité : authentification restreinte au domaine de l'organisation, RLS sur chaque table, déclencheur d'audit sur tout contenu de fiche, validation Zod partagée client et serveur, périmètre de diffusion documenté.",
+          "Qualité : 800 tests automatisés, dont des tests d'intégration entre modules et des tests RLS, 48 migrations versionnées, et une règle de méthode : « corrigé ne vaut que constaté à l'écran »."
+        ],
+        "results": "MVP atteint en août 2026 : parcours complet démontré de bout en bout sur la fiche pilote, proposition IA au point d'usage avec appel réel à une source publique, publication des trois formats. Référentiel des 90 pays chargé, import des fiches existantes et système de veille livrés à l'automne 2026. Mise en service interne en cours avec la direction des systèmes d'information.",
+        "stackDetail": "Next.js App Router · TypeScript · Tailwind · PostgreSQL / Supabase (RLS, migrations versionnées) · Zod · Tiptap · Export Word (docx) · IA encadrée · Vitest (800 tests)"
       },
       {
         "id": "tbs-pdc",

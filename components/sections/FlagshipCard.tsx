@@ -14,7 +14,7 @@ type Action = {
 };
 
 type Props = {
-  visual: "oif" | "incubation" | "tbs" | "ibf" | "gov" | "cap" | "operations" | "cevelab" | "determines" | "akto" | "datastudio";
+  visual: "oif" | "incubation" | "fiches" | "tbs" | "ibf" | "gov" | "cap" | "operations" | "cevelab" | "determines" | "akto" | "datastudio";
   badge: string;
   badgeType: "dev" | "live" | "done";
   hasAI?: boolean;
@@ -127,6 +127,70 @@ function IncubationVisual() {
       {/* Bottom label */}
       <text x="140" y="175" textAnchor="middle" fontFamily="var(--sp-font-mono)" fontSize="6"
         fill={COPPER} opacity="0.65" letterSpacing="0.05em">50+ ENDPOINTS · RLS · CRON ALERTES</text>
+    </svg>
+  );
+}
+
+function FichesVisual() {
+  const sections = ["Statut", "Coopération", "Politique", "Économie", "Numérique", "Langue"];
+  return (
+    <svg viewBox="0 0 280 180" xmlns="http://www.w3.org/2000/svg"
+      style={{ width: "100%", maxWidth: "280px", height: "auto", opacity: 0.85 }}>
+      <text x="14" y="14" fontFamily="var(--sp-font-mono)" fontSize="6.5"
+        fill={COPPER} fontWeight="500" letterSpacing="0.1em">FICHES PAYS · SOURCE DE VÉRITÉ UNIQUE</text>
+      <text x="266" y="14" textAnchor="end" fontFamily="var(--sp-font-mono)" fontSize="6.5"
+        fill={GOLD} fontWeight="500">90 PAYS</text>
+      {/* Fiche longue : la source */}
+      <rect x="14" y="24" width="118" height="132" fill="color-mix(in srgb, var(--sp-sur-sombre) 6%, transparent)"
+        stroke="color-mix(in srgb, var(--sp-or-jalon) 45%, transparent)" strokeWidth="0.9" rx="3"/>
+      <text x="22" y="36" fontFamily="var(--sp-font-mono)" fontSize="5.5"
+        fill={COPPER} letterSpacing="0.08em" fontWeight="500">FICHE LONGUE · v2</text>
+      {sections.map((sct, i) => {
+        const y = 44 + i * 18;
+        return (
+          <g key={sct}>
+            <rect x="22" y={y} width="102" height="13" fill="color-mix(in srgb, var(--sp-sur-sombre) 5%, transparent)"
+              stroke="color-mix(in srgb, var(--sp-sur-sombre) 14%, transparent)" strokeWidth="0.5" rx="1.5"/>
+            <text x="27" y={y + 9} fontFamily="var(--sp-font-mono)" fontSize="5"
+              fill="color-mix(in srgb, var(--sp-sur-sombre) 60%, transparent)">{sct}</text>
+            <rect x="74" y={y + 4.5} width={i % 2 ? 26 : 38} height="3.5" rx="1"
+              fill="color-mix(in srgb, var(--sp-sur-sombre) 18%, transparent)"/>
+            {i === 3 && (
+              <circle cx="118" cy={y + 6.5} r="2.6" fill="color-mix(in srgb, var(--sp-or-jalon) 65%, transparent)"/>
+            )}
+          </g>
+        );
+      })}
+      <text x="22" y="152" fontFamily="var(--sp-font-mono)" fontSize="4.6"
+        fill="color-mix(in srgb, var(--sp-sur-sombre) 45%, transparent)">source · millésime · suggestion tracée</text>
+      {/* Flèches de dérivation */}
+      {[52, 94, 136].map((y, i) => (
+        <g key={i}>
+          <line x1="132" y1="90" x2="150" y2={y} stroke="color-mix(in srgb, var(--sp-or-jalon) 45%, transparent)" strokeWidth="0.8"/>
+          <path d={`M150 ${y} l-4 -2 v4 z`} fill="color-mix(in srgb, var(--sp-or-jalon) 60%, transparent)"/>
+        </g>
+      ))}
+      {/* Trois formats générés */}
+      {[
+        { y: 40, t: "SYNTHÉTIQUE", sub: "1 page · infographie" },
+        { y: 82, t: "LONGUE · WORD", sub: "typographie conforme" },
+        { y: 124, t: "COMMUNICATION", sub: "chiffres · témoignage" },
+      ].map((f) => (
+        <g key={f.t}>
+          <rect x="152" y={f.y} width="114" height="30" fill="color-mix(in srgb, var(--sp-sur-sombre) 5%, transparent)"
+            stroke="color-mix(in srgb, var(--sp-or-jalon) 32%, transparent)" strokeWidth="0.7" rx="2.5"/>
+          <text x="160" y={f.y + 11} fontFamily="var(--sp-font-mono)" fontSize="5.5"
+            fill={COPPER} letterSpacing="0.08em" fontWeight="500">{f.t}</text>
+          <text x="160" y={f.y + 22} fontFamily="var(--sp-font-mono)" fontSize="4.8"
+            fill="color-mix(in srgb, var(--sp-sur-sombre) 50%, transparent)">{f.sub}</text>
+          <rect x="236" y={f.y + 7} width="22" height="16" rx="2"
+            fill="color-mix(in srgb, var(--sp-or-jalon) 14%, transparent)"
+            stroke="color-mix(in srgb, var(--sp-or-jalon) 40%, transparent)" strokeWidth="0.5"/>
+          <text x="247" y={f.y + 18} textAnchor="middle" fontFamily="var(--sp-font-mono)" fontSize="5" fill={GOLD} fontWeight="700">DOCX</text>
+        </g>
+      ))}
+      <text x="140" y="170" textAnchor="middle" fontFamily="var(--sp-font-mono)" fontSize="5.5"
+        fill="color-mix(in srgb, var(--sp-sur-sombre) 35%, transparent)" letterSpacing="0.06em">IA : PROPOSE ET POINTE, N'ÉCRIT JAMAIS · RLS · AUDIT · 800 TESTS</text>
     </svg>
   );
 }
@@ -615,6 +679,7 @@ function DataStudioVisual() {
 const visualBg: Record<string, string> = {
   oif:          "var(--sp-grad-section)",
   incubation:   "var(--sp-grad-section)",
+  fiches:       "var(--sp-grad-section)",
   tbs:          "var(--sp-grad-section)",
   ibf:          "var(--sp-grad-section)",
   gov:          "var(--sp-grad-section)",
@@ -720,6 +785,7 @@ export default function FlagshipCard({
         )}
         {visual === "oif" && <OifVisual />}
         {visual === "incubation" && <IncubationVisual />}
+        {visual === "fiches" && <FichesVisual />}
         {visual === "tbs" && <TbsVisual />}
         {visual === "ibf" && <IbfVisual />}
         {visual === "gov" && <GovVisual />}

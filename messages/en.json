@@ -66,7 +66,7 @@
         "period": "2024 to today",
         "title": "International project engineering · M&E expert",
         "org": "Organisation Internationale de la Francophonie · Paris",
-        "description": "International Project Engineering Officer in the Project Design and Monitoring Unit, with a key role in implementing results-based development strategies: project design, monitoring and analysis, structuring of logical frameworks and results chains, multi-donor coordination and institutional reporting aligned with OECD-DAC standards, methodological guidance of teams on accountability standards. In parallel, leading the modernisation of monitoring & evaluation systems: architecture of an institutional platform steering a portfolio of multilateral programmes, and end-to-end delivery of a project-mapping platform with guarded AI data extraction (document RAG, ethical guardrails, anti-hallucination), under technical supervision of an external vendor and in coordination of institutional compliance. Approach: strategy and execution aligned with results-based management, independence from vendors, institutional transferability, supervision and training of focal teams across several countries.",
+        "description": "International Project Engineering Officer in the Project Design and Monitoring Unit, with a key role in implementing results-based development strategies: project design, monitoring and analysis, structuring of logical frameworks and results chains, multi-donor coordination and institutional reporting aligned with OECD-DAC standards, methodological guidance of teams on accountability standards. In parallel, leading the modernisation of monitoring & evaluation systems: architecture of an institutional platform steering a portfolio of multilateral programmes, and end-to-end delivery of a project-mapping platform with guarded AI data extraction (document RAG, ethical guardrails, anti-hallucination), under technical supervision of an external vendor and in coordination of institutional compliance. Concrete deliverables: a project incubation and steering platform (RBM and M&E training, six-step guided incubation, SMART indicators, annual survey analysis, conversational assistant grounded in the M&E reference framework), a platform producing member-state country sheets from a single source, and the mapping of multilateral projects with AI document extraction. Approach: strategy and execution aligned with results-based management, independence from vendors, institutional transferability, supervision and training of focal teams across several countries.",
         "tags": [
           "Multilateral",
           "M&E · RBM",
@@ -162,10 +162,10 @@
   },
   "flagship": {
     "eyebrow": "Flagship work",
-    "h2Part1": "Eleven architectures, eleven",
+    "h2Part1": "Twelve architectures, twelve",
     "h2Emphasis": "scales",
     "h2End": " of transformation.",
-    "intro": "A selection of eleven flagship architectures, from institutional multilateral steering to my own SaaS product, including European donors, territorial governance, private operations, community and cultural life, and offline data analysis. Each one demonstrates a rare combination: strategic design, operational piloting, technical delivery.",
+    "intro": "A selection of twelve flagship architectures, from institutional multilateral steering to my own SaaS product, including European donors, territorial governance, private operations, community and cultural life, and offline data analysis. Each one demonstrates a rare combination: strategic design, operational piloting, technical delivery.",
     "cards": [
       {
         "id": "institutional-pilot",
@@ -251,6 +251,51 @@
             "label": "Learn more →",
             "type": "detail",
             "href": "/realisations/incubation-platform"
+          }
+        ]
+      },
+      {
+        "id": "fiches-pays",
+        "visual": "fiches",
+        "category": "Institutional editorial platform",
+        "role": "Designer · Functional architect · Project owner",
+        "title": "Country sheet production platform",
+        "subtitle": "International organisation · Paris",
+        "status": "MVP delivered · Internal rollout",
+        "statusType": "dev",
+        "description": "A platform that makes the long country sheet the single source of truth and automatically derives the summary sheet and the communication sheet from it, for the roughly 90 member states and governments of an international organisation. Figures sourced and dated from public data, contributions as tracked suggestions, editorial linter, AI that proposes at the point of use without ever writing in the human's place, compliant Word exports.",
+        "specs": [
+          {
+            "label": "Single source",
+            "value": "1 entry · 3 generated formats"
+          },
+          {
+            "label": "Reference data",
+            "value": "90 countries · 3 programmes · 20 projects"
+          },
+          {
+            "label": "Guarded AI",
+            "value": "Proposes and points, never writes"
+          },
+          {
+            "label": "Quality",
+            "value": "800 tests · 48 migrations · RLS + audit"
+          }
+        ],
+        "hasAI": true,
+        "stack": [
+          "Next.js",
+          "TypeScript",
+          "PostgreSQL · Supabase",
+          "RLS · Zod",
+          "Word export",
+          "Guarded AI"
+        ],
+        "actions": [
+          {
+            "label": "Learn more →",
+            "type": "detail",
+            "href": "/realisations/fiches-pays"
           }
         ]
       },
@@ -1011,6 +1056,28 @@
         ],
         "results": "Platform delivered and deployed in production. Adopted by the institution for its next project cohort. Analytics and reporting modules significantly reduced the time needed to produce progress reports.",
         "stackDetail": "Full-stack architecture · Vector base · Encapsulated generative AI (RAG + Vision) · Multi-role workflow · RLS · Scheduled alerts · Automated reporting"
+      },
+      {
+        "id": "fiches-pays",
+        "metaTitle": "Country sheet production platform · Carlos Hounsinou",
+        "metaDescription": "Institutional platform producing three country sheet formats from a single source: sourced indicators, tracked suggestions, editorial linter, guarded AI, Word exports.",
+        "title": "Country sheet production platform",
+        "subtitle": "International organisation · Paris",
+        "category": "Institutional editorial platform",
+        "status": "MVP delivered · Internal rollout",
+        "context": "An international organisation produces one sheet per member state or government, in three formats: a long reference sheet, an infographic summary sheet and a communication sheet. Production was manual: Word in track-changes mode, e-mail circuits, cross-checks by hand, layouts redone in other tools. The result: long lead times, outdated data, inconsistencies between formats and frequent typographic non-compliance.",
+        "challenge": "Make the long sheet the single source of truth, with no double entry, for a restricted-distribution document: strict hosting and access control, ten roles with distinct permissions, no figure without a source and a year, no invented data, and an AI that assists without ever committing the organisation to an unverified fact.",
+        "approach": [
+          "Data model structured by sections, versions and cooperation activities, with reference data for the 90 countries, the 3 strategic programmes and the 20 projects of the current programming cycle.",
+          "Contributions as tracked suggestions: each proposal carries a typed intent, arbitrated by a coordinator and then by the administrator; nothing is deleted, every version is kept.",
+          "Sourcing of figures from public connectors (World Bank, UNDP, IMF, international rankings) with source, date and freshness shown at the point of use.",
+          "Three-confidence-level watch system (certain, probable, to be verified): the agent alerts and points to the section concerned, the human remains the source of truth for what enters the sheet.",
+          "Editorial linter enforcing the production guide's rules (telegraphic style, chronology, typography) and Word exports of the three formats from the single source.",
+          "Security: authentication restricted to the organisation's domain, RLS on every table, audit trigger on all sheet content, Zod validation shared by client and server, documented distribution perimeter.",
+          "Quality: 800 automated tests, including integration tests between modules and RLS tests, 48 versioned migrations, and one method rule: \"fixed only counts once seen on screen\"."
+        ],
+        "results": "MVP reached in August 2026: full end-to-end journey demonstrated on the pilot sheet, AI proposal at the point of use with a real call to a public source, publication of the three formats. Reference data for the 90 countries loaded, import of existing sheets and watch system delivered in autumn 2026. Internal rollout under way with the IT department.",
+        "stackDetail": "Next.js App Router · TypeScript · Tailwind · PostgreSQL / Supabase (RLS, versioned migrations) · Zod · Tiptap · Word export (docx) · Guarded AI · Vitest (800 tests)"
       },
       {
         "id": "tbs-pdc",
