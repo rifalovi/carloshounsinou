@@ -162,10 +162,10 @@
   },
   "flagship": {
     "eyebrow": "Flagship work",
-    "h2Part1": "Twelve architectures, twelve",
+    "h2Part1": "Eleven architectures, eleven",
     "h2Emphasis": "scales",
     "h2End": " of transformation.",
-    "intro": "A selection of twelve flagship architectures, from institutional multilateral steering to my own SaaS product, including European donors, territorial governance, private operations, community and cultural life, and offline data analysis. Each one demonstrates a rare combination: strategic design, operational piloting, technical delivery.",
+    "intro": "A selection of eleven flagship architectures, from institutional multilateral steering to my own SaaS product, including European donors, territorial governance, private operations, community and cultural life, and offline data analysis. Each one demonstrates a rare combination: strategic design, operational piloting, technical delivery.",
     "cards": [
       {
         "id": "institutional-pilot",
@@ -392,45 +392,53 @@
         ]
       },
       {
-        "id": "indicators-platform",
-        "visual": "gov",
-        "category": "Territorial governance",
-        "role": "Lead designer",
-        "title": "Indicator-based steering platform",
-        "subtitle": "Territorial governance · West Africa",
-        "status": "In development",
-        "statusType": "dev",
-        "description": "Design and development of a secure web platform for data-driven local development steering. Rigorous workflow from collection to publication: annual campaigns, automated quality controls, participatory certification by sectoral focal points, and complete audit trail.",
+        "id": "les-determines",
+        "visual": "determines",
+        "category": "Community platform · Non-profit sector",
+        "role": "Design · Full-stack development",
+        "title": "Les Déterminés community life platform",
+        "subtitle": "Family of disciples · France · lesdetermines.org",
+        "status": "Delivered · In production",
+        "statusType": "live",
+        "description": "Bilingual, mobile-first web application bringing together in one place the life of a community previously scattered across WhatsApp, Zoom and in-person meetings: editable showcase, membership with validation, member area, group-based mentoring, agenda, testimonies, appointments, contributions and email CRM. Security enforced at database level (RLS) and GDPR compliance by design.",
         "specs": [
           {
-            "label": "Scale",
-            "value": "Territory and sub-divisions"
+            "label": "Architecture",
+            "value": "Next.js · Supabase · RLS on 100% of tables"
           },
           {
-            "label": "Framework",
-            "value": "Local Development Plan"
+            "label": "Features",
+            "value": "Membership · Groups · Agenda · Testimonies · CRM"
           },
           {
-            "label": "Profiles",
-            "value": "3 roles (Admin / Editor / Reader)"
+            "label": "Access",
+            "value": "7 roles · Bilingual FR/EN · Mobile-first"
           },
           {
             "label": "Status",
-            "value": "In development"
+            "value": "Delivered · In production"
           }
         ],
         "stack": [
-          "Secure web architecture",
-          "Indicator framework",
-          "Certification workflow",
-          "Audit trail",
-          "Multi-role"
+          "Next.js 16",
+          "React 19",
+          "TypeScript",
+          "Supabase",
+          "Tailwind · shadcn/ui",
+          "next-intl",
+          "Leaflet",
+          "Capacitor"
         ],
         "actions": [
           {
+            "label": "Visit the site",
+            "type": "external",
+            "href": "https://lesdetermines.org"
+          },
+          {
             "label": "Learn more →",
             "type": "detail",
-            "href": "/realisations/indicators-platform"
+            "href": "/realisations/les-determines"
           }
         ]
       },
@@ -582,57 +590,6 @@
             "label": "Learn more →",
             "type": "detail",
             "href": "/realisations/operations-platform"
-          }
-        ]
-      },
-      {
-        "id": "les-determines",
-        "visual": "determines",
-        "category": "Community platform · Non-profit sector",
-        "role": "Design · Full-stack development",
-        "title": "Les Déterminés community life platform",
-        "subtitle": "Family of disciples · France · lesdetermines.org",
-        "status": "Delivered · In production",
-        "statusType": "live",
-        "description": "Bilingual, mobile-first web application bringing together in one place the life of a community previously scattered across WhatsApp, Zoom and in-person meetings: editable showcase, membership with validation, member area, group-based mentoring, agenda, testimonies, appointments, contributions and email CRM. Security enforced at database level (RLS) and GDPR compliance by design.",
-        "specs": [
-          {
-            "label": "Architecture",
-            "value": "Next.js · Supabase · RLS on 100% of tables"
-          },
-          {
-            "label": "Features",
-            "value": "Membership · Groups · Agenda · Testimonies · CRM"
-          },
-          {
-            "label": "Access",
-            "value": "7 roles · Bilingual FR/EN · Mobile-first"
-          },
-          {
-            "label": "Status",
-            "value": "Delivered · In production"
-          }
-        ],
-        "stack": [
-          "Next.js 16",
-          "React 19",
-          "TypeScript",
-          "Supabase",
-          "Tailwind · shadcn/ui",
-          "next-intl",
-          "Leaflet",
-          "Capacitor"
-        ],
-        "actions": [
-          {
-            "label": "Visit the site",
-            "type": "external",
-            "href": "https://lesdetermines.org"
-          },
-          {
-            "label": "Learn more →",
-            "type": "detail",
-            "href": "/realisations/les-determines"
           }
         ]
       },
@@ -1120,27 +1077,6 @@
         ],
         "results": "Both platforms were deployed and adopted across all programme stakeholders. Operator training enabled quick uptake and autonomous use from the first months.",
         "stackDetail": "Web architecture · OECD-DAC standards · Multi-donor reporting · Multi-role access · Operator training"
-      },
-      {
-        "id": "indicators-platform",
-        "metaTitle": "Territorial steering platform · Carlos Hounsinou",
-        "metaDescription": "Secure platform for data-driven local development steering: annual campaigns, participatory certification, audit trail. Geographic scope: West Africa.",
-        "title": "Indicator-based steering platform",
-        "subtitle": "Territorial governance · West Africa",
-        "category": "Territorial governance",
-        "status": "In development",
-        "context": "A territorial governance body in West Africa wanted to move from managing its local development plan with fragmented Excel files to a shared web platform guaranteeing the quality and traceability of data produced by multiple sectoral actors.",
-        "challenge": "Designing a participatory certification workflow adapted to sectoral focal points with limited digital literacy, while ensuring the rigour of published data: structured collection, automated quality controls and a tamper-proof audit trail.",
-        "approach": [
-          "3 distinct access profiles (Admin / Editor / Reader) with RLS ensuring data isolation.",
-          "Structured annual campaigns: collection windows, automated reminders, close-out and archiving.",
-          "Automated quality controls on entry: value ranges, cross-indicator consistency checks, duplicate detection.",
-          "Participatory certification: sequential validation by sectoral focal points before publication.",
-          "Complete audit log: full traceability of every change with timestamp and author identification.",
-          "Responsive interface adapted to field connectivity constraints."
-        ],
-        "results": "First version tested with sectoral focal points. Feedback enabled refinement of the certification workflow and the data entry interface. Full deployment under way.",
-        "stackDetail": "Secure web architecture · Multi-role RLS · Indicator registry · Participatory certification workflow · Audit trail · Responsive interface"
       },
       {
         "id": "cap-citoyen",

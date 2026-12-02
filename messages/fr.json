@@ -162,10 +162,10 @@
   },
   "flagship": {
     "eyebrow": "Réalisations phares",
-    "h2Part1": "Douze architectures, douze",
+    "h2Part1": "Onze architectures, onze",
     "h2Emphasis": "échelles",
     "h2End": " de transformation.",
-    "intro": "Une sélection de douze architectures phares, du pilotage institutionnel multilatéral au produit SaaS en propre, en passant par les bailleurs européens, la gouvernance territoriale, les opérations privées, la vie communautaire et culturelle, et l'analyse de données hors ligne. Chacune témoigne d'une combinaison rare : conception stratégique, pilotage opérationnel, livraison technique.",
+    "intro": "Une sélection de onze architectures phares, du pilotage institutionnel multilatéral au produit SaaS en propre, en passant par les bailleurs européens, la gouvernance territoriale, les opérations privées, la vie communautaire et culturelle, et l'analyse de données hors ligne. Chacune témoigne d'une combinaison rare : conception stratégique, pilotage opérationnel, livraison technique.",
     "cards": [
       {
         "id": "institutional-pilot",
@@ -392,45 +392,53 @@
         ]
       },
       {
-        "id": "indicators-platform",
-        "visual": "gov",
-        "category": "Gouvernance territoriale",
-        "role": "Concepteur principal",
-        "title": "Plateforme de pilotage par les indicateurs",
-        "subtitle": "Gouvernance territoriale · Afrique de l'Ouest",
-        "status": "En développement",
-        "statusType": "dev",
-        "description": "Conception et développement d'une plateforme web sécurisée pour le pilotage du développement territorial par les données. Workflow rigoureux de la collecte à la publication : campagnes annuelles, contrôles qualité automatiques, certification participative par les points focaux sectoriels et journal d'audit complet.",
+        "id": "les-determines",
+        "visual": "determines",
+        "category": "Plateforme communautaire · Secteur associatif",
+        "role": "Conception · Développement full-stack",
+        "title": "Plateforme de vie communautaire Les Déterminés",
+        "subtitle": "Famille de disciples · France · lesdetermines.org",
+        "status": "Livré · En production",
+        "statusType": "live",
+        "description": "Application web bilingue, pensée d'abord pour le mobile, qui réunit en un seul espace la vie d'une communauté jusque-là dispersée entre WhatsApp, Zoom et le présentiel : vitrine éditable, adhésion avec validation, espace membre, accompagnement par groupes, agenda, témoignages, rendez-vous, cotisations et CRM email. Sécurité posée au niveau de la base (RLS) et conformité RGPD dès la conception.",
         "specs": [
           {
-            "label": "Échelle",
-            "value": "Territoire et subdivisions"
+            "label": "Architecture",
+            "value": "Next.js · Supabase · RLS sur 100 % des tables"
           },
           {
-            "label": "Cadre",
-            "value": "Plan de Développement local"
+            "label": "Fonctionnalités",
+            "value": "Adhésion · Groupes · Agenda · Témoignages · CRM"
           },
           {
-            "label": "Profils",
-            "value": "3 rôles (Admin / Éditeur / Lecteur)"
+            "label": "Accès",
+            "value": "7 rôles · Bilingue FR/EN · Mobile-first"
           },
           {
             "label": "Statut",
-            "value": "En développement"
+            "value": "Livré · En production"
           }
         ],
         "stack": [
-          "Architecture web sécurisée",
-          "Référentiel d'indicateurs",
-          "Workflow de certification",
-          "Journal d'audit",
-          "Multi-rôles"
+          "Next.js 16",
+          "React 19",
+          "TypeScript",
+          "Supabase",
+          "Tailwind · shadcn/ui",
+          "next-intl",
+          "Leaflet",
+          "Capacitor"
         ],
         "actions": [
           {
+            "label": "Voir le site",
+            "type": "external",
+            "href": "https://lesdetermines.org"
+          },
+          {
             "label": "En savoir plus →",
             "type": "detail",
-            "href": "/realisations/indicators-platform"
+            "href": "/realisations/les-determines"
           }
         ]
       },
@@ -582,57 +590,6 @@
             "label": "En savoir plus →",
             "type": "detail",
             "href": "/realisations/operations-platform"
-          }
-        ]
-      },
-      {
-        "id": "les-determines",
-        "visual": "determines",
-        "category": "Plateforme communautaire · Secteur associatif",
-        "role": "Conception · Développement full-stack",
-        "title": "Plateforme de vie communautaire Les Déterminés",
-        "subtitle": "Famille de disciples · France · lesdetermines.org",
-        "status": "Livré · En production",
-        "statusType": "live",
-        "description": "Application web bilingue, pensée d'abord pour le mobile, qui réunit en un seul espace la vie d'une communauté jusque-là dispersée entre WhatsApp, Zoom et le présentiel : vitrine éditable, adhésion avec validation, espace membre, accompagnement par groupes, agenda, témoignages, rendez-vous, cotisations et CRM email. Sécurité posée au niveau de la base (RLS) et conformité RGPD dès la conception.",
-        "specs": [
-          {
-            "label": "Architecture",
-            "value": "Next.js · Supabase · RLS sur 100 % des tables"
-          },
-          {
-            "label": "Fonctionnalités",
-            "value": "Adhésion · Groupes · Agenda · Témoignages · CRM"
-          },
-          {
-            "label": "Accès",
-            "value": "7 rôles · Bilingue FR/EN · Mobile-first"
-          },
-          {
-            "label": "Statut",
-            "value": "Livré · En production"
-          }
-        ],
-        "stack": [
-          "Next.js 16",
-          "React 19",
-          "TypeScript",
-          "Supabase",
-          "Tailwind · shadcn/ui",
-          "next-intl",
-          "Leaflet",
-          "Capacitor"
-        ],
-        "actions": [
-          {
-            "label": "Voir le site",
-            "type": "external",
-            "href": "https://lesdetermines.org"
-          },
-          {
-            "label": "En savoir plus →",
-            "type": "detail",
-            "href": "/realisations/les-determines"
           }
         ]
       },
@@ -1120,27 +1077,6 @@
         ],
         "results": "Les deux plateformes ont été déployées et adoptées par l'ensemble des parties prenantes du programme. La formation des opérateurs a permis une prise en main rapide et une utilisation autonome dès les premiers mois.",
         "stackDetail": "Architecture web · Standards CAD-OCDE · Reporting multi-bailleur · Multi-rôles · Formation opérateurs"
-      },
-      {
-        "id": "indicators-platform",
-        "metaTitle": "Plateforme de pilotage territorial · Carlos Hounsinou",
-        "metaDescription": "Plateforme sécurisée de pilotage du développement territorial par les données : campagnes annuelles, certification participative, journal d'audit. Portée géographique : Afrique de l'Ouest.",
-        "title": "Plateforme de pilotage par les indicateurs",
-        "subtitle": "Gouvernance territoriale · Afrique de l'Ouest",
-        "category": "Gouvernance territoriale",
-        "status": "En développement",
-        "context": "Une structure de gouvernance territoriale en Afrique de l'Ouest souhaitait passer d'un pilotage de son plan de développement local par des fichiers Excel fragmentés à une plateforme web partagée, garantissant la qualité et la traçabilité des données produites par des acteurs sectoriels multiples.",
-        "challenge": "Concevoir un workflow de certification participatif adapté à des points focaux sectoriels peu familiers des outils numériques, tout en garantissant la rigueur des données publiées : collecte structurée, contrôles qualité automatiques et journal d'audit infalsifiable.",
-        "approach": [
-          "3 profils d'accès distincts (Admin / Éditeur / Lecteur) avec RLS garantissant l'isolation des données.",
-          "Campagnes annuelles structurées : périodes de collecte, relances automatiques, clôture et archivage.",
-          "Contrôles qualité automatiques à la saisie : plages de valeurs, cohérence inter-indicateurs, doublons.",
-          "Certification participative : validation séquentielle par les points focaux sectoriels avant publication.",
-          "Journal d'audit complet : traçabilité de chaque modification avec horodatage et identification de l'auteur.",
-          "Interface responsive adaptée aux contraintes de connectivité terrain."
-        ],
-        "results": "Première version testée avec les points focaux sectoriels. Les retours ont permis d'affiner le workflow de certification et l'interface de saisie. Déploiement complet en cours.",
-        "stackDetail": "Architecture web sécurisée · RLS multi-rôles · Référentiel d'indicateurs · Workflow de certification participatif · Journal d'audit · Interface responsive"
       },
       {
         "id": "cap-citoyen",

@@ -14,7 +14,7 @@ type Action = {
 };
 
 type Props = {
-  visual: "oif" | "incubation" | "fiches" | "tbs" | "ibf" | "gov" | "cap" | "operations" | "cevelab" | "determines" | "akto" | "datastudio";
+  visual: "oif" | "incubation" | "fiches" | "tbs" | "ibf" | "cap" | "operations" | "cevelab" | "determines" | "akto" | "datastudio";
   badge: string;
   badgeType: "dev" | "live" | "done";
   hasAI?: boolean;
@@ -296,58 +296,6 @@ function IbfVisual() {
       <text x="160" y="140" textAnchor="middle" fill="color-mix(in srgb, var(--sp-or-jalon) 90%, transparent)" fontFamily="var(--sp-font-mono)" fontSize="8">Reporting UE · CAD-OCDE</text>
       <circle cx="160" cy="90" r="8" fill="color-mix(in srgb, var(--sp-or-jalon) 30%, transparent)" stroke="color-mix(in srgb, var(--sp-or-jalon) 60%, transparent)" strokeWidth="1"/>
       <text x="160" y="94" textAnchor="middle" fill={CREAM} fontFamily="var(--sp-font-mono)" fontSize="7">IBF</text>
-    </svg>
-  );
-}
-
-function GovVisual() {
-  return (
-    <svg viewBox="0 0 280 180" xmlns="http://www.w3.org/2000/svg"
-      style={{ width: "100%", maxWidth: "280px", height: "auto", opacity: 0.85 }}>
-      {/* Star MVP */}
-      <text x="268" y="18" textAnchor="end" fontFamily="var(--sp-font-mono)" fontSize="7"
-        fill={GOLD} fontWeight="500">★ MVP</text>
-      {/* Band 1 — Portail public */}
-      <rect x="12" y="24" width="230" height="40" fill="color-mix(in srgb, var(--sp-sur-sombre) 6%, transparent)"
-        stroke="color-mix(in srgb, var(--sp-or-jalon) 45%, transparent)" strokeWidth="0.8" rx="3"/>
-      <text x="20" y="36" fontFamily="var(--sp-font-mono)" fontSize="7"
-        fill="color-mix(in srgb, var(--sp-or-jalon) 80%, transparent)" fontWeight="500" letterSpacing="0.06em">PORTAIL PUBLIC</text>
-      {/* Circle ◯ empty */}
-      <circle cx="256" cy="44" r="8" fill="none" stroke={COPPER} strokeWidth="1.5"/>
-      <rect x="20" y="39" width="56" height="14" fill="color-mix(in srgb, var(--sp-sur-sombre) 7%, transparent)" stroke="color-mix(in srgb, var(--sp-sur-sombre) 15%, transparent)" strokeWidth="0.5" rx="2"/>
-      <rect x="82" y="39" width="56" height="14" fill="color-mix(in srgb, var(--sp-sur-sombre) 7%, transparent)" stroke="color-mix(in srgb, var(--sp-sur-sombre) 15%, transparent)" strokeWidth="0.5" rx="2"/>
-      <rect x="144" y="39" width="56" height="14" fill="color-mix(in srgb, var(--sp-sur-sombre) 7%, transparent)" stroke="color-mix(in srgb, var(--sp-sur-sombre) 15%, transparent)" strokeWidth="0.5" rx="2"/>
-      {/* Band 2 — Espace authentifié */}
-      <rect x="12" y="72" width="230" height="64" fill="color-mix(in srgb, var(--sp-or-jalon) 10%, transparent)"
-        stroke="color-mix(in srgb, var(--sp-or-jalon) 60%, transparent)" strokeWidth="0.8" rx="3"/>
-      <text x="20" y="84" fontFamily="var(--sp-font-mono)" fontSize="7"
-        fill="color-mix(in srgb, var(--sp-or-jalon) 80%, transparent)" fontWeight="500" letterSpacing="0.05em">ESPACE AUTHENTIFIÉ</text>
-      {/* Circle ◑ half filled */}
-      <circle cx="256" cy="104" r="8" fill="none" stroke={COPPER} strokeWidth="1.5"/>
-      <path d="M256 96 A8 8 0 0 1 256 112 Z" fill={COPPER}/>
-      {/* Role nodes */}
-      <circle cx="52" cy="104" r="9" fill="color-mix(in srgb, var(--sp-or-jalon) 45%, transparent)" stroke="color-mix(in srgb, var(--sp-or-jalon) 85%, transparent)" strokeWidth="1"/>
-      <text x="52" y="107" textAnchor="middle" fontFamily="var(--sp-font-mono)" fontSize="5.5" fill={CREAM}>ADM</text>
-      <circle cx="130" cy="104" r="9" fill="color-mix(in srgb, var(--sp-or-jalon) 25%, transparent)" stroke="color-mix(in srgb, var(--sp-or-jalon) 60%, transparent)" strokeWidth="1"/>
-      <text x="130" y="107" textAnchor="middle" fontFamily="var(--sp-font-mono)" fontSize="5.5" fill={CREAM}>ÉDI</text>
-      <circle cx="208" cy="104" r="9" fill="color-mix(in srgb, var(--sp-or-jalon) 12%, transparent)" stroke="color-mix(in srgb, var(--sp-or-jalon) 40%, transparent)" strokeWidth="1"/>
-      <text x="208" y="107" textAnchor="middle" fontFamily="var(--sp-font-mono)" fontSize="5.5" fill={CREAM}>LEC</text>
-      <line x1="61" y1="104" x2="121" y2="104" stroke="color-mix(in srgb, var(--sp-or-jalon) 35%, transparent)" strokeWidth="0.7" strokeDasharray="3,2"/>
-      <line x1="139" y1="104" x2="199" y2="104" stroke="color-mix(in srgb, var(--sp-or-jalon) 28%, transparent)" strokeWidth="0.7" strokeDasharray="3,2"/>
-      <rect x="20" y="122" width="204" height="5" fill="color-mix(in srgb, var(--sp-sur-sombre) 8%, transparent)" rx="2.5"/>
-      <rect x="20" y="122" width="153" height="5" fill="color-mix(in srgb, var(--sp-or-jalon) 50%, transparent)" rx="2.5"/>
-      <text x="180" y="129" fontFamily="var(--sp-font-mono)" fontSize="5.5" fill="color-mix(in srgb, var(--sp-or-jalon) 70%, transparent)">75 %</text>
-      {/* Band 3 — Référentiel & audit */}
-      <rect x="12" y="144" width="230" height="28" fill="color-mix(in srgb, var(--sp-sur-sombre) 4%, transparent)"
-        stroke="color-mix(in srgb, var(--sp-or-jalon) 30%, transparent)" strokeWidth="0.8" rx="3"/>
-      {/* Circle ◉ filled */}
-      <circle cx="256" cy="158" r="8" fill={COPPER} opacity="0.85"/>
-      <circle cx="256" cy="158" r="3.5" fill={CREAM} opacity="0.35"/>
-      <text x="20" y="155" fontFamily="var(--sp-font-mono)" fontSize="7"
-        fill="color-mix(in srgb, var(--sp-or-jalon) 60%, transparent)" fontWeight="500" letterSpacing="0.05em">RÉFÉRENTIEL &amp; AUDIT</text>
-      <line x1="20" y1="162" x2="80" y2="162" stroke="color-mix(in srgb, var(--sp-or-jalon) 28%, transparent)" strokeWidth="1"/>
-      <line x1="86" y1="162" x2="146" y2="162" stroke="color-mix(in srgb, var(--sp-or-jalon) 18%, transparent)" strokeWidth="1"/>
-      <line x1="152" y1="162" x2="212" y2="162" stroke="color-mix(in srgb, var(--sp-or-jalon) 10%, transparent)" strokeWidth="1"/>
     </svg>
   );
 }
@@ -682,7 +630,6 @@ const visualBg: Record<string, string> = {
   fiches:       "var(--sp-grad-section)",
   tbs:          "var(--sp-grad-section)",
   ibf:          "var(--sp-grad-section)",
-  gov:          "var(--sp-grad-section)",
   cap:          "var(--sp-grad-section)",
   operations:   "var(--sp-grad-section)",
   cevelab:      "var(--sp-grad-section)",
@@ -788,7 +735,6 @@ export default function FlagshipCard({
         {visual === "fiches" && <FichesVisual />}
         {visual === "tbs" && <TbsVisual />}
         {visual === "ibf" && <IbfVisual />}
-        {visual === "gov" && <GovVisual />}
         {visual === "cap" && <CapVisual alt={capImageAlt} />}
         {visual === "operations" && <OperationsVisual />}
         {visual === "cevelab" && <CevelabVisual />}

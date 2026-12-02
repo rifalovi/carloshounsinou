@@ -8,7 +8,6 @@ const SLUGS = [
   "fiches-pays",
   "tbs-pdc",
   "eu-platforms",
-  "indicators-platform",
   "cevelab",
   "cap-citoyen",
   "operations-platform",
