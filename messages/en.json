@@ -743,7 +743,7 @@
       {
         "label": "II. SaaS",
         "value": 5,
-        "description": "SaaS products in production, including Suivi-Projets, Emploi-Jeune, CeveLab and Cap Citoyen",
+        "description": "SaaS products in production: Suivi-Projets, Emploi-Jeune, CeveLab, Cap Citoyen, TBS-PDC",
         "bar": 60
       },
       {
