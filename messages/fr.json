@@ -64,13 +64,13 @@
     "timeline": [
       {
         "period": "2024 à aujourd'hui",
-        "title": "De l'ingénierie des projets à la modernisation des S&E",
+        "title": "Ingénierie de projets internationaux · Expert suivi-évaluation",
         "org": "Organisation Internationale de la Francophonie · Paris",
-        "description": "Pilotage de la modernisation des dispositifs de suivi-évaluation et supervision des équipes référentes sur plusieurs pays. Conception et déploiement d'une plateforme institutionnelle pour digitaliser le pilotage d'un portefeuille de programmes internationaux. Pilotage de bout en bout d'une plateforme institutionnelle de cartographie des projets multilatéraux, intégrant une extraction automatique de données par intelligence artificielle, en supervision technique d'un prestataire externe et coordination de la conformité institutionnelle. De la spécification à la gouvernance, en encadrement direct des opérateurs.",
+        "description": "Chargé d'ingénierie de projets internationaux au Service Conception et Suivi de Projet, avec un rôle clé dans la mise en œuvre de stratégies de développement axées sur les résultats : conception, suivi et analyse des projets, structuration des cadres logiques et des chaînes de résultats, coordination multi-bailleurs et reporting institutionnel alignés sur les standards OCDE-CAD, encadrement méthodologique des équipes sur les standards de redevabilité. En parallèle, pilotage de la modernisation des dispositifs de suivi-évaluation : architecture d'une plateforme institutionnelle de pilotage d'un portefeuille de programmes multilatéraux, et pilotage de bout en bout d'une plateforme de cartographie des projets intégrant une extraction de données par intelligence artificielle encadrée (RAG documentaire, garde-fous éthiques, anti-hallucination), en supervision technique d'un prestataire externe et en coordination de la conformité institutionnelle. Approche : stratégie et exécution alignées sur la GAR, indépendance vis-à-vis des prestataires, transmissibilité institutionnelle, supervision et formation des équipes référentes sur plusieurs pays.",
         "tags": [
           "Multilatéral",
-          "Architecture",
-          "S&E"
+          "S&E · GAR",
+          "IA encadrée"
         ],
         "accent": "primary"
       },

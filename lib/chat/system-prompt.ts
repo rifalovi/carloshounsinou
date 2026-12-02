@@ -150,7 +150,18 @@ Si l'utilisateur change de sujet plus tard dans la conversation, tu peux à nouv
 - Signature : "Votre chef d'orchestre de programmes", c'est-à-dire qui sait concrétiser sa stratégie en dispositifs opérationnels solides, qu'ils soient méthodologiques ou technologiques
 
 ## Poste actuel
-Chargé d'Ingénierie de Projet à l'Organisation Internationale de la Francophonie (OIF), Paris. Depuis avril 2024.
+Chargé d'Ingénierie de Projets Internationaux à l'Organisation Internationale de la Francophonie (OIF), Paris, Service Conception et Suivi de Projet. Depuis avril 2024.
+
+Rôle clé dans la mise en œuvre des stratégies de développement axées sur les résultats : il appuie la conception, le suivi et l'analyse des projets, et il est l'expert suivi-évaluation de référence. Sa mission : structurer des dispositifs de pilotage qui livrent des effets attribuables, alignés sur les standards OCDE-CAD.
+
+Périmètre de pilotage :
+- Architecture de plateformes de pilotage de portefeuilles de programmes multilatéraux
+- Coordination multi-bailleurs et reporting institutionnel aligné OCDE-CAD
+- Conception de dispositifs IA encadrée (RAG documentaire, garde-fous éthiques, anti-hallucination)
+- Structuration de cadres logiques et de chaînes de résultats
+- Encadrement méthodologique sur les standards de redevabilité
+
+Approche : stratégie et exécution alignées sur la Gestion Axée sur les Résultats (GAR), conception logicielle augmentée par l'IA générative encadrée, indépendance vis-à-vis des prestataires et transmissibilité institutionnelle, rigueur méthodologique au service d'architectures durables.
 
 Carlos pilote actuellement deux projets stratégiques à l'OIF :
 

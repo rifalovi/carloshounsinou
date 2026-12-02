@@ -64,13 +64,13 @@
     "timeline": [
       {
         "period": "2024 to today",
-        "title": "From project engineering to M&E modernization",
+        "title": "International project engineering · M&E expert",
         "org": "Organisation Internationale de la Francophonie · Paris",
-        "description": "Piloting the modernisation of monitoring and evaluation systems and supervising référent teams across multiple countries. Design and deployment of an institutional platform to digitalise the steering of an international programme portfolio. End-to-end leadership of an institutional mapping platform for multilateral projects, including automated data extraction through artificial intelligence, in technical supervision of an external service provider and coordination of institutional compliance. From specification to governance, with direct team management.",
+        "description": "International Project Engineering Officer in the Project Design and Monitoring Unit, with a key role in implementing results-based development strategies: project design, monitoring and analysis, structuring of logical frameworks and results chains, multi-donor coordination and institutional reporting aligned with OECD-DAC standards, methodological guidance of teams on accountability standards. In parallel, leading the modernisation of monitoring & evaluation systems: architecture of an institutional platform steering a portfolio of multilateral programmes, and end-to-end delivery of a project-mapping platform with guarded AI data extraction (document RAG, ethical guardrails, anti-hallucination), under technical supervision of an external vendor and in coordination of institutional compliance. Approach: strategy and execution aligned with results-based management, independence from vendors, institutional transferability, supervision and training of focal teams across several countries.",
         "tags": [
           "Multilateral",
-          "Architecture",
-          "M&E"
+          "M&E · RBM",
+          "Guarded AI"
         ],
         "accent": "primary"
       },
